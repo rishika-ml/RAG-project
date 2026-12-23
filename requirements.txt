@@ -1,0 +1,66 @@
+groq
+langchain-groq
+langchain-huggingface
+
+# 2. LANGCHAIN FRAMEWORK
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+
+# 3. VECTOR DATABASE
+chromadb
+langchain-chroma
+
+# 4. EMBEDDING MODELS - HUGGING FACE
+sentence-transformers
+transformers
+torch
+huggingface-hub
+
+# 5. DOCUMENT PROCESSING
+pypdf
+PyPDF2
+python-docx
+docx2txt
+unstructured
+
+# 6. TEXT PROCESSING
+tiktoken
+nltk
+regex
+
+# 7. DATA PROCESSING
+numpy
+pandas
+
+# 8. ENVIRONMENT VARIABLES & CONFIGURATION
+python-dotenv
+pydantic
+PyYAML
+
+# 9. FRONTEND - STREAMLIT
+streamlit
+streamlit-extras
+
+# 10. BACKEND / API
+fastapi
+uvicorn
+python-multipart
+
+# 11. HTTP REQUESTS
+requests
+httpx
+aiohttp
+
+# 12. IMAGE & OCR PROCESSING (OPTIONAL)
+Pillow
+pytesseract
+pdf2image
+
+# 13. UTILITIES
+tqdm
+typing-extensions
+
+# 14. LOGGING & MONITORING
+loguru
